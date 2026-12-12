@@ -8,7 +8,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/fakewindowsize.svg)](https://pypi.org/project/fakewindowsize/)
 [![Python versions](https://img.shields.io/pypi/pyversions/fakewindowsize.svg)](https://pypi.org/project/fakewindowsize/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/carlosplanchon/fakewindowsize)
+[![DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0394de.svg?labelColor=1e1b1b)](https://deepwiki.com/carlosplanchon/fakewindowsize)
 
 *Python module to generate realistic screen resolutions.*
 
